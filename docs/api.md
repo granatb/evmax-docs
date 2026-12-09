@@ -2,7 +2,7 @@
 
 ## Available today
 
-Use the [data index](https://evmax.ai/data/) to discover the legacy bulk downloads, which covered 2026/27 GW4–7 when checked on 9 December 2026. Editorial forecasts are published separately, such as the [early GW15 preview](https://evmax.ai/fpl/gw15/projections/). Coverage and stages differ across the two collections. See the [rights guide](licensing.md) before reuse.
+Use the [data index](https://evmax.ai/data/) to discover the historical bulk downloads, which covered 2026/27 GW4–7 when checked on 9 December 2026. Editorial forecasts are published separately, such as the [early GW15 preview](https://evmax.ai/fpl/gw15/projections/). Coverage and stages differ across the two collections. See the [rights guide](licensing.md) before reuse.
 
 ## Proposed forecast-only contract (illustrative, not live)
 
